@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPylas-login</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <header>
+        <h1>MyPilas</h1>
+    </header>
+
+    <main class="container-login">
+        <div class="card-login">
+            <h2> Acesse sua conta </h2>
+            <p> Informe seu usuário e senha</p>
+
+
+            <label for="usuario">Usuário:</label>   
+            <input type="text" id="usuario" placeholder="Digite seu nome de usuário">
+
+            <label for="senha">Senha:</label>   
+            <input type="password" id="senha" placeholder="Digite sua senha">
+
+            <button class="btn-entrar" onclick="entrar()">
+                Entrar
+            </button>
+
+            <p id="mensagem"></p>
+
+            <a class="centralizado" href="index.html">
+                Voltar para a página inicial
+            </a>
+
+        </div>
+    </main>
+    
+    <script src="javascripts/login.js"></script>
+
+    <footer class="layout-rodape">
+      <div id="contatos" class="container">
+        <p>Curso Programador FrontEnd SENAI 2026.</p>
+        <p> &copy; Dev Éric. Entre em contato por 
+          <a classe="contato" aria-label="WhatsApp" href="https://wa.me/5521967710158" target="_blank"><i class="fab fa-whatsapp"> whatsapp</i></a> 
+          ou 
+          <a classe="contato" aria-label="E-mail" href="mailto:ericpeixoto@outlook.com.br" target="_blank"><i class="far fa-envelope"> e-mail</i></a>. </p>
+      </div>
+    </footer>
+</body>
+</html>

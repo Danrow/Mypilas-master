@@ -1,9 +1,9 @@
 .layout-cabecalho {
   height: 60px;
   line-height: 60px;
-  border-bottom: 1px solid #ccc;
+  border-bottom: 1px solid var(--cor-cinza-botao);
 
-  background-color: #fff;
+  background-color: var(--cor-branco);
 }
 
 .layout-cabecalho--home {
@@ -22,20 +22,21 @@
   padding: 80px 0;
   margin-top: 60px;
 
-  background-color: #7ab55c;
+  background-color: var(--cor-principal);
+  
 }
 
 .layout-depoimento {
   padding: 80px 0;
-  background-color: #e7e7e7;
+  background-color: var(--cor-cinza-claro);
 }
 
 .layout-rodape {
   padding: 40px 0;
 
-  background-color: #484848;
+  background-color: var(--cor-cinza);
 
-  color: #fff;
+  color: var(--cor-branco);
   text-align: center;
 }
 

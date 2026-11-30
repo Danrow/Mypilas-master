@@ -1,0 +1,133 @@
+:root {
+    --fundo: #F0F4F1;
+    --card: #FFFFFF;
+    --texto: #333333;
+    --texto-claro: #FFFFFF;
+    --cor-vermelho: #C62828;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* CABEÇALHO E RODAPÉ */
+
+header,
+footer {
+    background-color: var(--cor-principal);
+    color: var(--texto-claro);
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+/* CARD DE LOGIN */
+
+.card-login {
+    background-color: var(--card);
+    width: 400px;
+    max-width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000020;
+}
+
+.card-login h2,
+.card-login p {
+    text-align: center;
+}
+
+
+/* CAMPOS DE DIGITAÇÃO */
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+
+/* BOTÃO ENTRAR */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: var(--cor-principal);
+    color: var(--texto-claro);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cor-hover);
+}
+
+
+/* MENSAGENS DO SISTEMA */
+
+#mensagem {
+    color: var(--cor-vermelho);
+    font-weight: bold;
+}
+
+
+/* LINK VOLTAR */
+.centralizado {
+    display: block;
+    text-align: center;
+
+    border-bottom: 0px none !important;
+}
+
+.centralizado:hover {
+    text-decoration: underline !important;
+}
+
+
+.pagina-login button {
+    background-color: #287C43;
+}
+
+.pagina-login input {
+    width: 100%;
+    padding: 12px;
+}
+
+.pagina-login header {
+    background-color: #287C43;
+}
