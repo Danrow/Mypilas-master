@@ -143,20 +143,6 @@ button:hover {
     font-weight: bold;
 }
 
-
-/* LINK VOLTAR */
-.centralizado {
-    display: block;
-    text-align: center;
-
-    border-bottom: 0px none !important;
-}
-
-.centralizado:hover {
-    text-decoration: underline !important;
-}
-
-
 .pagina-login button {
     background-color: #287C43;
 }
@@ -164,43 +150,6 @@ button:hover {
 .pagina-login input {
     width: 100%;
     padding: 12px;
-}
-
-.pagina-login header {
-    background-color: #287C43;
-}
-
-.layout-cabecalho {
-  height: 60px;
-  line-height: 60px;
-  border-bottom: 1px solid var(--cor-cinza-botao);
-
-  background-color: var(--cor-branco);
-}
-
-.layout-cabecalho--home {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 9999;
-}
-
-.layout-planos {
-  padding: 80px 0;
-}
-
-.layout-chamada {
-  padding: 80px 0;
-  margin-top: 60px;
-
-  background-color: var(--cor-principal);
-  
-}
-
-.layout-depoimento {
-  padding: 80px 0;
-  background-color: var(--cor-cinza-claro);
 }
 
 .layout-rodape {
@@ -212,12 +161,26 @@ button:hover {
   text-align: center;
 }
 
-@media(max-width: 749px) {
-  .layout-planos .row > div:not(.ultima-coluna) {
-    margin-bottom: 40px;
-  }
+a {
+    color: var(--cor-principal);
 }
 
-.layout-assinatura {
-  padding: 40px 0;
+a:hover {
+    color: var(--cor-azul-hover);
+    border-bottom: 1px solid;
+}
+
+/* LINK VOLTAR */
+.centralizado {
+    color: var(--cor-principal);
+    display: block;
+    text-align: center;
+
+    text-decoration: none;
+}
+
+.centralizado:hover {
+    color: var(--cor-azul-hover);
+    text-decoration: underline;
+    border-bottom: 0px none;
 }
