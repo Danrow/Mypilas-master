@@ -1,10 +1,12 @@
 async function entrar() {
-    let usuario = document.getElementById("usuario").Value;
+
+    let usuario = document.getElementById("usuario").value;
     let senha = document.getElementById("senha").value;
+
     let resposta = await fetch("/login", {
         method: "POST",
         headers: {
-            "Content-Type": "appliacation/json"
+            "Content-Type": "application/json"
         },
         body: JSON.stringify({
             usuario: usuario,
@@ -17,8 +19,9 @@ async function entrar() {
         window.location.href = "painel.html";
     }
     else {
-        document.getElementById("mensagem").textContent = ""
+        document.getElementById("mensagem").textContent = "Usuário ou senha incorretos!"
     }
+    
 }
 
 function sair() {
