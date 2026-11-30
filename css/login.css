@@ -1,0 +1,186 @@
+:root {
+    --fundo: #F0F4F1;
+    --card: #FFFFFF;
+    --texto: #333333;
+    --texto-claro: #FFFFFF;
+    --cor-vermelho: #C62828;
+
+    /* CORES PRINCIPAIS */
+    --cor-principal: #516692;
+    --cor-verde: #1757aa;
+    --cor-hover: #333d92;
+
+    --cor-azul: #004B86;
+    --cor-azul-hover: #003B6A;
+
+    --cor-vermelho: #C20303;
+
+
+    /* CORES NEUTRAS */
+    --cor-branco: #FFFFFF;
+    --cor-preto: #313131;
+
+    --cor-cinza: #95A4A5;
+    --cor-cinza-claro: #CCCCCC;
+    --cor-cinza-botao: #BBBBBB;
+    --cor-cinza-hover: #AAAAAA;
+
+
+    /* CORES DO MENU */
+
+    --cor-fundo-menu: #FBFBFB;
+    --cor-borda-menu: #EEEEEE;
+}
+
+html {
+    font-size: 62.5%; /* 10px */
+}
+  
+body {
+    margin: 0;
+  
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.4rem;
+    background-color: var(--cor-cinza-claro);
+}
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* CABEÇALHO E RODAPÉ */
+
+header,
+footer {
+    background-color: var(--cor-principal);
+    color: var(--texto-claro);
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+/* CARD DE LOGIN */
+
+.card-login {
+    background-color: var(--card);
+    width: 400px;
+    max-width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000020;
+}
+
+.card-login h2,
+.card-login p {
+    text-align: center;
+}
+
+
+/* CAMPOS DE DIGITAÇÃO */
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+
+/* BOTÃO ENTRAR */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: var(--cor-principal);
+    color: var(--texto-claro);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cor-hover);
+}
+
+
+/* MENSAGENS DO SISTEMA */
+
+#mensagem {
+    color: var(--cor-vermelho);
+    font-weight: bold;
+}
+
+.pagina-login button {
+    background-color: #287C43;
+}
+
+.pagina-login input {
+    width: 100%;
+    padding: 12px;
+}
+
+.layout-rodape {
+  padding: 40px 0;
+
+  background-color: var(--cor-cinza);
+
+  color: var(--cor-branco);
+  text-align: center;
+}
+
+a {
+    color: var(--cor-principal);
+}
+
+a:hover {
+    color: var(--cor-azul-hover);
+    border-bottom: 1px solid;
+}
+
+/* LINK VOLTAR */
+.centralizado {
+    color: var(--cor-principal);
+    display: block;
+    text-align: center;
+
+    text-decoration: none;
+}
+
+.centralizado:hover {
+    color: var(--cor-azul-hover);
+    text-decoration: underline;
+    border-bottom: 0px none;
+}
