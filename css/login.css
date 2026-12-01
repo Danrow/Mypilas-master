@@ -1,35 +1,10 @@
+@import url('styles.css');
 :root {
     --fundo: #F0F4F1;
     --card: #FFFFFF;
     --texto: #333333;
     --texto-claro: #FFFFFF;
     --cor-vermelho: #C62828;
-
-    /* CORES PRINCIPAIS */
-    --cor-principal: #516692;
-    --cor-verde: #1757aa;
-    --cor-hover: #333d92;
-
-    --cor-azul: #004B86;
-    --cor-azul-hover: #003B6A;
-
-    --cor-vermelho: #C20303;
-
-
-    /* CORES NEUTRAS */
-    --cor-branco: #FFFFFF;
-    --cor-preto: #313131;
-
-    --cor-cinza: #95A4A5;
-    --cor-cinza-claro: #CCCCCC;
-    --cor-cinza-botao: #BBBBBB;
-    --cor-cinza-hover: #AAAAAA;
-
-
-    /* CORES DO MENU */
-
-    --cor-fundo-menu: #FBFBFB;
-    --cor-borda-menu: #EEEEEE;
 }
 
 html {
@@ -181,6 +156,6 @@ a:hover {
 
 .centralizado:hover {
     color: var(--cor-azul-hover);
-    text-decoration: underline;
-    border-bottom: 0px none;
+    text-decoration: underline !important;
+    border-bottom: 0px none !important;
 }
