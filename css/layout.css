@@ -34,11 +34,14 @@
 
 .layout-rodape {
   padding: 20px 0;
-
+  
   background-color: var(--cor-cinza);
 
   color: var(--cor-branco);
   text-align: center;
+
+  position: sticky;
+  margin-top: auto;
 }
 
 @media(max-width: 749px) {
