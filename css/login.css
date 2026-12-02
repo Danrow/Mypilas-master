@@ -1,10 +1,28 @@
-@import url('styles.css');
 :root {
     --fundo: #F0F4F1;
-    --card: #FFFFFF;
     --texto: #333333;
     --texto-claro: #FFFFFF;
     --cor-vermelho: #C62828;
+}
+@media (prefers-color-scheme: dark){
+    :root {
+    --fundo: #1f1f1f;
+    --texto: #ffffff;
+    --texto-claro: #ffffff;
+    --cor-vermelho: #C62828;
+}
+[data-theme=light]{
+    --fundo: #F0F4F1;
+    --texto: #333333;
+    --texto-claro: #FFFFFF;
+    --cor-vermelho: #C62828;
+}
+[data-theme=light]{
+    --fundo: #1f1f1f;
+    --texto: #ffffff;
+    --texto-claro: #ffffff;
+    --cor-vermelho: #C62828; 
+}
 }
 
 html {
@@ -64,6 +82,7 @@ main {
     width: 400px;
     max-width: 100%;
     padding: 30px;
+    border: 1px solid var(--cor-borda-sombra);
     border-radius: 12px;
     box-shadow: 0 4px 15px #00000020;
 }
@@ -93,8 +112,11 @@ input {
 
 
 /* BOTÃO ENTRAR */
+.header-status-row {
+    margin-top: 10px;
+}
 
-button {
+button:not(.theme-toggle) {
     width: 100%;
     padding: 12px;
     margin-top: 20px;
@@ -106,8 +128,8 @@ button {
     cursor: pointer;
 }
 
-button:hover {
-    background-color: var(--cor-hover);
+button:hover:not(.theme-toggle) {
+    background-color: var(--cor-azul-hover);
 }
 
 
@@ -128,25 +150,14 @@ button:hover {
 }
 
 .layout-rodape {
-  padding: 40px 0;
-
   background-color: var(--cor-cinza);
 
   color: var(--cor-branco);
   text-align: center;
 }
 
-a {
-    color: var(--cor-principal);
-}
-
-a:hover {
-    color: var(--cor-azul-hover);
-    border-bottom: 1px solid;
-}
-
 /* LINK VOLTAR */
-.centralizado {
+.centralizado{
     color: var(--cor-principal);
     display: block;
     text-align: center;
@@ -154,8 +165,26 @@ a:hover {
     text-decoration: none;
 }
 
-.centralizado:hover {
+.centralizado:hover{
     color: var(--cor-azul-hover);
     text-decoration: underline !important;
     border-bottom: 0px none !important;
+}
+
+#contatos a{
+    color: var(--cor-azul);
+}
+
+#contatos a:hover {
+    color: var(--cor-azul-hover);
+    border-bottom: 1px solid;
+}
+
+.campo {
+    border: 1px solid var(--cor-cinza-botao);
+    background-color: var(--cor-campo);
+}
+
+input::placeholder{
+  color: var(--cor-campo-texto);
 }

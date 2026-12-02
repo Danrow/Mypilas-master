@@ -1,9 +1,9 @@
 .layout-cabecalho {
   height: 60px;
   line-height: 60px;
-  border-bottom: 1px solid var(--cor-cinza-botao);
+  border-bottom: 1px solid var(--cor-borda-menu);
 
-  background-color: var(--cor-branco);
+  background-color: var(--cor-fundo-menu);
 }
 
 .layout-cabecalho--home {
@@ -16,6 +16,7 @@
 
 .layout-planos {
   padding: 80px 0;
+  background-color: var(--cor-fundo);
 }
 
 .layout-chamada {
@@ -32,7 +33,7 @@
 }
 
 .layout-rodape {
-  padding: 40px 0;
+  padding: 20px 0;
 
   background-color: var(--cor-cinza);
 
@@ -48,4 +49,5 @@
 
 .layout-assinatura {
   padding: 40px 0;
+  background-color: var(--cor-fundo);
 }

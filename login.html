@@ -7,12 +7,17 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
     <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/styles.css">
 
 </head>
 <body>
     <header>
         <h1>MyPilas</h1>
     </header>
+
+    <div class="header-status-row">
+        <button id="themeToggle" class="theme-toggle icon-only" onclick="toggleTheme()" title="Alternar tema" aria-label="Alternar tema">☀️</button>
+    </div>
 
     <main class="container-login">
         <div class="card-login">
@@ -21,10 +26,10 @@
 
 
             <label for="usuario">Usuário:</label>   
-            <input type="text" id="usuario" placeholder="Digite seu nome de usuário">
+            <input class="campo" type="text" id="usuario" placeholder="Digite seu nome de usuário">
 
             <label for="senha">Senha:</label>   
-            <input type="password" id="senha" placeholder="Digite sua senha">
+            <input class="campo" type="password" id="senha" placeholder="Digite sua senha">
 
             <button class="btn-entrar" onclick="entrar()">
                 Entrar
@@ -50,6 +55,7 @@
     </footer>
 
     <script src="javascripts/login.js"></script>
+    <script src="javascripts/app.js"></script>
 
 </body>
 </html>
