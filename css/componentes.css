@@ -250,8 +250,14 @@ body {
 
   background: none;
   background-image: url("../img/bars.png");
-
   outline: none;
+  
+}
+
+@media(max-width: 575px) {
+  .botao-chaveador {
+    margin-right: 35px;
+  }
 }
 
 @media(min-width: 992px) {

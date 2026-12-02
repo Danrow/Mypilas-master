@@ -106,6 +106,7 @@
 }
 
 [data-theme=dark]{
+    .botao-chaveador {filter: invert(1) brightness(2);}
     color-scheme: dark;
 
     /* CORES PRINCIPAIS */
